@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LYM49 Official Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <div class="logo">LYM49</div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#members">MEMBERS</a>
+        <a href="#trainees">TRAINEES</a>
+        <a href="#news">NEWS</a>
+        <a href="#about">ABOUT</a>
+    </nav>
+</header>
+
+<main>
+
+<section id="home" class="hero">
+    <p class="subtitle">ORACLE CYNICAL MELLOW 49</p>
+
+    <h1>WELCOME TO<br>LYM49</h1>
+
+    <p>
+        Where every dream blooms into
+        a beautiful new story.
+    </p>
+
+    <a href="#members" class="button">
+        EXPLORE MEMBERS
+    </a>
+</section>
+
+<section id="news">
+    <h2>Latest Announcements</h2>
+    <p>Stay updated with the latest news from LYM49.</p>
+    <div id="announcement-list">
+        No announcements yet.
+    </div>
+</section>
+
+<section id="members">
+    <h2>Our Members</h2>
+    <p>Meet the wonderful members of LYM49.</p>
+    <div id="member-list">
+        Member information will appear here.
+    </div>
+</section>
+
+<section id="trainees">
+    <h2>Our Trainees</h2>
+    <p>Discover the next generation of LYM49.</p>
+</section>
+
+<section id="about">
+    <h2>About LYM49</h2>
+    <p>
+        LYM49 is a virtual idol community
+        where dreams, friendship and creativity bloom.
+    </p>
+</section>
+
+</main>
+
+<footer>
+    <h3>LYM49 OFFICIAL</h3>
+    <p>Oracle Cynical Mellow 49</p>
+    <p>© 2026 LYM49. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
