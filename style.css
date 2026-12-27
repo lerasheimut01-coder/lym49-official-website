@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fffafb;
+    color: #39323a;
+}
+
+header {
+    background: white;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #f0dfe5;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: bold;
+    color: #c58b9e;
+    letter-spacing: 4px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #51444c;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+nav a:hover {
+    color: #c58b9e;
+}
+
+.hero {
+    min-height: 570px;
+    background: linear-gradient(
+        135deg,
+        #f8e9ef,
+        #fffafb,
+        #e9e6f4
+    );
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.subtitle {
+    letter-spacing: 5px;
+    color: #b47d91;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(55px, 10vw, 95px);
+    line-height: 1.1;
+    color: #a66f85;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #75616b;
+    margin-bottom: 30px;
+}
+
+.button {
+    text-decoration: none;
+    background: #c58b9e;
+    color: white;
+    padding: 14px 30px;
+    font-size: 12px;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #98677b;
+}
+
+section:not(.hero) {
+    padding: 75px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #a66f85;
+    margin-bottom: 18px;
+}
+
+section p {
+    color: #857580;
+    line-height: 1.8;
+}
+
+#news, #about {
+    background: white;
+}
+
+#announcement-list,
+#member-list {
+    margin-top: 30px;
+    padding: 30px;
+    background: #fcf2f5;
+    border: 1px solid #f1dce4;
+    color: #957787;
+}
+
+footer {
+    background: #a66f85;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    line-height: 2;
+}
+
+footer h3 {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 4px;
+}
+
+footer p {
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        min-height: 480px;
+    }
+}
